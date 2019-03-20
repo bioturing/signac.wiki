@@ -88,7 +88,7 @@ if (condition) {
 
 Use `<-`, not `=`, for assignment.
 
-**GOOD**: 
+GOOD: 
 `x <- 5`
 
 BAD: 
