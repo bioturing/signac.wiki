@@ -4,8 +4,9 @@ Welcome to the Signac Coding-style!
 * Must be meaningful
 * Ends with .R
 
-GOOD: predict_ad_revenue.R <br>
-BAD: foo.R
+GOOD: `predict_ad_revenue.R `
+
+BAD: `foo.R`
 
 # Identifiers
 * All lower case letters and words separated with dots (**variable.name**)
