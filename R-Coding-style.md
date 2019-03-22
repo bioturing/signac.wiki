@@ -17,7 +17,7 @@ _Exception_: When creating a classed object, the function name (_constructor_) a
 The maximum line length is 80 characters.
 
 # Indentation
-Tab: 4 spaces
+Tab: 2 spaces
 
 Place spaces around all binary operators (`=`,`+`, `-`, `>`, etc.).
 Exception: ** Spaces around `=`'s are  optional when passing parameters in a function call.**
